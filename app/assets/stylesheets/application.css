@@ -1,0 +1,149 @@
+/* ==========================
+   SUPPORTDESK - MAIN STYLES
+========================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6fa;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main dashboard */
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+/* Header */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #1e3a5f;
+}
+
+.dashboard-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Create ticket button */
+
+.new-ticket-button {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.new-ticket-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Welcome section */
+
+.welcome-section {
+  background: white;
+  padding: 35px;
+  margin-top: 30px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.welcome-section h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.welcome-section p {
+  margin-bottom: 0;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Tickets section */
+
+.tickets-section {
+  margin-top: 40px;
+}
+
+.tickets-section h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+/* Individual ticket cards */
+
+.ticket-card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  transition: box-shadow 0.2s ease;
+}
+
+.ticket-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.ticket-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #1e3a5f;
+}
+
+.ticket-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Empty state */
+
+.tickets-section > p {
+  background: white;
+  padding: 25px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  color: #64748b;
+  text-align: center;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 25px 16px;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .welcome-section {
+    padding: 25px;
+  }
+}
