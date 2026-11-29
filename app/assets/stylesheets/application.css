@@ -68,6 +68,9 @@ body {
   margin-top: 30px;
   border-radius: 12px;
   border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .welcome-section h2 {
@@ -79,6 +82,10 @@ body {
   margin-bottom: 0;
   color: #64748b;
   line-height: 1.6;
+}
+
+.welcome-section > div {
+  margin-bottom: 15px;
 }
 
 /* Tickets section */
@@ -128,6 +135,37 @@ body {
   border-radius: 10px;
   color: #64748b;
   text-align: center;
+}
+
+.edit-ticket-button {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 9px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-ticket-button:hover {
+  background-color: #1d4ed8;
+}
+
+.delete-ticket-button {
+  display: inline-block;
+  background-color: #dc2626;
+  color: white;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-ticket-button:hover {
+  background-color: #b91c1c;
 }
 
 /* Responsive layout */

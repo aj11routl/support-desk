@@ -13,7 +13,7 @@ Rails.application.routes.draw do
   # root "posts#index"
 
   
-  resources :tickets, only: [:index, :new, :create]
+  resources :tickets, only: [:index, :new, :create, :show, :edit, :update, :destroy]
   root "tickets#index"
 
 end

@@ -1,0 +1,57 @@
+<div class="dashboard">
+  <header class="dashboard-header">
+    <div>
+      <h1>Edit Ticket</h1>
+      <p>Ticket number: <%= @ticket.id %></p>
+    </div>
+
+    <%= link_to "Back to Dashboard", root_path %>
+  </header>
+
+  <section class="welcome-section">
+    <h2>Ticket #<%= @ticket.id %>: <%= @ticket.title %></h2>
+    <p><%= @ticket.description %></p>
+    <p><b>Priority: </b><%= @ticket.priority %></p>
+    <p><b>Status: </b><%= @ticket.status %></p>
+  </section>
+
+  <section class="welcome-section">
+
+    <h2>Edit details</h2>
+    <%= form_with model: @ticket do |form| %>
+    <% if @ticket.errors.any? %>
+    <div class="error-messages">
+        <h3>Please fix the following errors:</h3>
+
+        <ul>
+        <% @ticket.errors.full_messages.each do |message| %>
+            <li><%= message %></li>
+        <% end %>
+        </ul>
+    </div>
+    <% end %>
+      <div>
+        <%= form.label :title %>
+        <%= form.text_field :title %>
+      </div>
+
+      <div>
+        <%= form.label :description %>
+        <%= form.text_area :description %>
+      </div>
+
+      <div>
+        <%= form.label :priority %>
+        <%= form.select :priority, ["Low", "Medium", "High"] %>
+      </div>
+
+      <div>
+        <%= form.label :status %>
+        <%= form.select :status, ["Open", "In Progress", "Closed"] %>
+      </div>
+
+      <%= form.submit "Update Ticket" %>
+    <% end %>
+
+  </section>
+</div>

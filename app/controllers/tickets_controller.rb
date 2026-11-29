@@ -17,6 +17,30 @@ class TicketsController < ApplicationController
     end
   end
 
+  def show
+    @ticket = Ticket.find(params[:id])
+  end
+
+  def edit
+    @ticket = Ticket.find(params[:id])
+  end
+
+  def update
+    @ticket = Ticket.find(params[:id])
+
+    if @ticket.update(ticket_params)
+      redirect_to root_path
+    else
+      render :edit, status: :unprocessable_entity
+    end
+  end
+
+  def destroy
+    @ticket = Ticket.find(params[:id])
+    @ticket.destroy
+    redirect_to root_path
+  end
+
   private
 
   def ticket_params
